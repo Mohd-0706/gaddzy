@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gaddzy – Sell Your Phone, Tablet & Smartwatch</title>
+<meta name="description" content="Gaddzy is India's most trusted buyback platform. Sell your old mobile, tablet, or smartwatch at the best price with free doorstep pickup."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ========== APP WRAPPER ========== -->
+<div id="app">
+
+  <!-- Global Header -->
+  <header class="home-header">
+    <img src="assets/logo.png" alt="Gaddzy" class="header-logo" onclick="goTo('screen-home')" style="cursor:pointer"/>
+    <nav class="desktop-nav">
+      <a href="#how" class="nav-link" onclick="goTo('screen-home')">How it Works</a>
+      <a href="#why" class="nav-link" onclick="goTo('screen-home')">Why Us</a>
+      <a href="#about" class="nav-link" onclick="goTo('screen-home')">About Us</a>
+    </nav>
+    <button class="header-btn" onclick="goTo('screen-sell-type')">Sell Now</button>
+  </header>
+
+  <!-- ========== SCREEN: HOME ========== -->
+  <div class="screen active" id="screen-home">
+    <div class="home-scroll">
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-tag"><i class="fa-solid fa-shield-halved"></i> India's Trusted Buyback Platform</div>
+        <h1 class="hero-title">Sell Your Device.<br/><span class="hero-accent">Get Paid Instantly.</span></h1>
+        <p class="hero-sub">Free doorstep pickup · Instant payment · Zero hassle</p>
+        <button class="btn-primary hero-cta" onclick="goTo('screen-sell-type')">Sell Mobile →</button>
+        <div class="hero-devices">
+          <div class="hero-device-card" onclick="startSell('Mobile')">
+            <img src="assets/phone.png" alt="Mobile"/>
+            <span>Mobile</span>
+          </div>
+          <div class="hero-device-card" onclick="startSell('Tablet')">
+            <img src="assets/tablet.png" alt="Tablet"/>
+            <span>Tablet</span>
+          </div>
+          <div class="hero-device-card" onclick="startSell('Smartwatch')">
+            <img src="assets/smartwatch.png" alt="Smartwatch"/>
+            <span>Smartwatch</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust badges -->
+      <section class="trust-strip">
+        <div class="trust-item"><span class="trust-icon"><i class="fa-solid fa-truck"></i></span><span>Free Pickup</span></div>
+        <div class="trust-item"><span class="trust-icon"><i class="fa-solid fa-bolt"></i></span><span>Instant Payment</span></div>
+        <div class="trust-item"><span class="trust-icon"><i class="fa-solid fa-house"></i></span><span>Door Inspection</span></div>
+        <div class="trust-item"><span class="trust-icon"><i class="fa-solid fa-lock"></i></span><span>100% Safe</span></div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section" id="how">
+        <div class="section-label">Simple Process</div>
+        <h2 class="section-title">How Gaddzy Works</h2>
+        <div class="timeline-container">
+          <div class="timeline-track"></div>
+          <div class="timeline-step">
+            <div class="timeline-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <div class="timeline-content">
+              <strong>Select Device</strong>
+              <p>Choose your phone, tablet, or smartwatch and model.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-icon"><i class="fa-solid fa-tags"></i></div>
+            <div class="timeline-content">
+              <strong>Get Instant Quote</strong>
+              <p>Answer a few condition questions and get your price.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div class="timeline-content">
+              <strong>Book Pickup</strong>
+              <p>Schedule a free doorstep pickup at your convenience.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-icon"><i class="fa-solid fa-wallet"></i></div>
+            <div class="timeline-content">
+              <strong>Get Paid</strong>
+              <p>Get paid instantly via UPI, bank transfer, or cash.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Gaddzy -->
+      <section class="section why-section" id="why">
+        <div class="section-label">Why Us</div>
+        <h2 class="section-title">Why Choose Gaddzy</h2>
+        <div class="why-grid">
+          <div class="why-card"><div class="why-ico"><i class="fa-solid fa-sack-dollar"></i></div><strong>Best Price</strong><p>We offer market-leading buyback prices guaranteed.</p></div>
+          <div class="why-card"><div class="why-ico"><i class="fa-solid fa-magnifying-glass"></i></div><strong>On-Spot Inspection</strong><p>No hidden deductions. Transparent condition check at your door.</p></div>
+          <div class="why-card"><div class="why-ico"><i class="fa-solid fa-handshake"></i></div><strong>Trusted by Thousands</strong><p>Over 50,000 happy customers across India.</p></div>
+          <div class="why-card"><div class="why-ico"><i class="fa-solid fa-mobile-screen"></i></div><strong>All Major Brands</strong><p>We accept Apple, Samsung, OnePlus, Xiaomi, and more.</p></div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section about-section" id="about">
+        <div class="about-inner">
+          <div class="section-label">About Gaddzy</div>
+          <h2 class="section-title">Making Selling Simple</h2>
+          <p class="about-text">Gaddzy is a buyback-only platform built for trust and speed. We believe selling your old device should be as simple as a few taps — no scams, no undervaluation, no waiting. Just a fair price and instant payment.</p>
+        </div>
+      </section>
+
+      <div class="home-footer">
+        <img src="assets/logo.png" alt="Gaddzy" class="footer-logo"/>
+        <p>© 2025 Gaddzy. All rights reserved.</p>
+        <p class="footer-small">A buyback-only platform. We only buy, we don't sell.</p>
+      </div>
+
+    </div>
+  </div><!-- end screen-home -->
+
+  <!-- ========== SCREEN: SELL TYPE ========== -->
+  <div class="screen" id="screen-sell-type">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">What are you selling?</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:12%"></div></div>
+    <div class="flow-body">
+      <p class="flow-sub">Select your device type to get started</p>
+      <div class="type-grid">
+        <div class="type-card" onclick="startSell('Mobile')">
+          <img src="assets/phone.png" alt="Mobile"/>
+          <strong>Mobile</strong>
+          <span>Smartphones of all brands</span>
+        </div>
+        <div class="type-card" onclick="startSell('Tablet')">
+          <img src="assets/tablet.png" alt="Tablet"/>
+          <strong>Tablet</strong>
+          <span>iPad, Android tablets</span>
+        </div>
+        <div class="type-card" onclick="startSell('Smartwatch')">
+          <img src="assets/smartwatch.png" alt="Smartwatch"/>
+          <strong>Smartwatch</strong>
+          <span>Apple Watch, Galaxy Watch</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: BRAND SELECTION ========== -->
+  <div class="screen" id="screen-brand">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Select Brand</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:25%"></div></div>
+    <div class="flow-body">
+      <div class="search-wrap">
+        <span class="search-ico"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" class="search-input" id="brand-search" placeholder="Search brand..." oninput="filterBrands(this.value)"/>
+      </div>
+      <div class="brand-grid" id="brand-grid"></div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: SERIES SELECTION ========== -->
+  <div class="screen" id="screen-series">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title" id="series-title">Select Series</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:40%"></div></div>
+    <div class="flow-body">
+      <p class="flow-sub" id="series-sub">Choose a series</p>
+      <div class="list-cards" id="series-list"></div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: MODEL SELECTION ========== -->
+  <div class="screen" id="screen-model">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title" id="model-title">Select Model</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:55%"></div></div>
+    <div class="flow-body">
+      <div class="list-cards" id="model-list"></div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: VARIANT SELECTION ========== -->
+  <div class="screen" id="screen-variant">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title" id="variant-title">Select Variant</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:65%"></div></div>
+    <div class="flow-body">
+      <p class="flow-sub">Choose storage size</p>
+      <div class="variant-grid" id="variant-grid"></div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: BASE VALUE ========== -->
+  <div class="screen" id="screen-base-value">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Estimated Value</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:70%"></div></div>
+    <div class="flow-body center-body">
+      <div class="value-card modern-quote">
+        <div class="mq-header">
+           <div class="mq-device" id="value-device-name"></div>
+        </div>
+        <div class="mq-body">
+           <div class="mq-label">Maximum value up to</div>
+           <div class="mq-price" id="value-price">₹0</div>
+           <div class="mq-note">*Final price depends on device condition</div>
+        </div>
+        <div class="mq-footer">
+          <div class="mq-trust">
+            <span><i class="fa-solid fa-bolt" style="color:#f59e0b"></i> Instant Payment</span>
+            <span><i class="fa-solid fa-truck-fast" style="color:var(--accent)"></i> Free Pickup</span>
+            <span><i class="fa-solid fa-shield-halved" style="color:var(--green)"></i> Safe & Secure</span>
+          </div>
+        </div>
+      </div>
+      <button class="btn-primary full-btn" onclick="goTo('screen-cond-1')">Get Exact Value →</button>
+      <p class="value-hint">Answer a few questions about your device condition</p>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: CONDITION 1 - Overall ========== -->
+  <div class="screen" id="screen-cond-1">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Device Condition</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:75%"></div></div>
+    <div class="flow-body">
+      <div class="cond-section-tag">Section 1 of 4 · Overall Condition</div>
+      <h2 class="cond-title">Basic Check</h2>
+      <p class="cond-sub">Answer honestly for the most accurate price</p>
+      <div class="yn-questions" id="yn-questions"></div>
+      <button class="btn-primary full-btn mt-auto" onclick="nextCondSection(2)">Continue →</button>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: CONDITION 2 - Physical ========== -->
+  <div class="screen" id="screen-cond-2">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Physical Condition</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:80%"></div></div>
+    <div class="flow-body">
+      <div class="cond-section-tag">Section 2 of 4 · Screen & Physical</div>
+      <h2 class="cond-title">Screen & Body</h2>
+      <div id="physical-questions"></div>
+      <button class="btn-primary full-btn" onclick="nextCondSection(3)">Continue →</button>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: CONDITION 3 - Functional ========== -->
+  <div class="screen" id="screen-cond-3">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Functional Issues</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:87%"></div></div>
+    <div class="flow-body">
+      <div class="cond-section-tag">Section 3 of 4 · Functional & Accessories</div>
+      <h2 class="cond-title">Any Issues?</h2>
+      <p class="cond-sub">Select all that apply (leave blank if none)</p>
+      <div class="check-section">
+        <div class="check-group-title">Functional Issues</div>
+        <div id="functional-checks"></div>
+      </div>
+      <div class="check-section">
+        <div class="check-group-title">Missing Accessories</div>
+        <div id="accessory-checks"></div>
+      </div>
+      <button class="btn-primary full-btn" onclick="nextCondSection(4)">Continue →</button>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: CONDITION 4 - Warranty ========== -->
+  <div class="screen" id="screen-cond-4">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Warranty Details</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:93%"></div></div>
+    <div class="flow-body">
+      <div class="cond-section-tag">Section 4 of 4 · Warranty Condition</div>
+      <h2 class="cond-title">When did you buy it?</h2>
+      <p class="cond-sub">This helps us calculate your warranty value</p>
+      <div class="list-cards" id="warranty-list"></div>
+      <button class="btn-primary full-btn" onclick="calcFinalPrice()">Get My Final Quote →</button>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: FINAL QUOTE ========== -->
+  <div class="screen" id="screen-quote">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goTo('screen-home')">✕</button>
+      <div class="flow-title">Your Quote</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:100%"></div></div>
+    <div class="flow-body center-body">
+      <div class="quote-card">
+        <div class="quote-badge"><i class="fa-solid fa-star" style="color:#fbbf24"></i> Your Estimated Value</div>
+        <div class="quote-device" id="quote-device"></div>
+        <div class="quote-price" id="quote-price">₹0</div>
+        <div class="quote-breakdown" id="quote-breakdown"></div>
+        <div class="quote-trust">
+          <div class="qt-item"><span><i class="fa-solid fa-truck"></i></span><span>Free Doorstep Pickup</span></div>
+          <div class="qt-item"><span><i class="fa-solid fa-bolt"></i></span><span>Paid Within 30 Mins</span></div>
+          <div class="qt-item"><span><i class="fa-solid fa-lock"></i></span><span>Safe & Secure</span></div>
+        </div>
+      </div>
+      <button class="btn-primary full-btn" onclick="goTo('screen-pickup')">Book Free Pickup →</button>
+      <button class="btn-outline full-btn" onclick="goTo('screen-home')">Sell Another Device</button>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: BOOK PICKUP ========== -->
+  <div class="screen" id="screen-pickup">
+    <div class="flow-header">
+      <button class="back-btn" onclick="goBack()">←</button>
+      <div class="flow-title">Book Free Pickup</div>
+      <div style="width:36px"></div>
+    </div>
+    <div class="flow-progress"><div class="flow-bar" style="width:100%"></div></div>
+    <div class="flow-body">
+      <div class="pickup-layout">
+        <div class="pickup-left">
+          <div class="pickup-form">
+            <h3 style="font-size:20px;font-weight:800;color:var(--black);margin-bottom:24px;margin-top:0;">Your Details</h3>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" class="form-input" placeholder="Enter your name"/>
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" class="form-input" placeholder="+91 98765 43210"/>
+            </div>
+            <div class="form-group">
+              <label>Pickup Address</label>
+              <textarea class="form-input" rows="3" placeholder="Flat/House No, Street, Area, City"></textarea>
+            </div>
+            <div class="form-group">
+              <label>Preferred Pickup Date</label>
+              <input type="date" class="form-input"/>
+            </div>
+            <div class="form-group">
+              <label>Preferred Time Slot</label>
+              <div class="slot-grid">
+                <div class="slot-card active" onclick="selectSlot(this)">9 AM – 12 PM</div>
+                <div class="slot-card" onclick="selectSlot(this)">12 PM – 3 PM</div>
+                <div class="slot-card" onclick="selectSlot(this)">3 PM – 6 PM</div>
+                <div class="slot-card" onclick="selectSlot(this)">6 PM – 9 PM</div>
+              </div>
+            </div>
+            <button class="btn-primary full-btn" style="margin-top:16px;" onclick="confirmPickup()">Confirm Free Pickup →</button>
+          </div>
+        </div>
+        
+        <div class="pickup-right">
+          <div class="pickup-summary-card">
+            <h3 class="ps-title">Order Summary</h3>
+            <div class="pickup-device-summary" id="pickup-summary"></div>
+            <div class="ps-trust">
+              <span><i class="fa-solid fa-truck-fast"></i> Free Doorstep Pickup</span>
+              <span><i class="fa-solid fa-money-bill-wave"></i> Instant Payment</span>
+              <span><i class="fa-solid fa-shield-halved"></i> 100% Safe & Secure</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCREEN: PICKUP CONFIRMED ========== -->
+  <div class="screen" id="screen-confirmed">
+    <div class="flow-body center-body" style="justify-content:center;min-height:80vh">
+      <div class="confirmed-wrap">
+        <div class="confirmed-icon"><i class="fa-solid fa-circle-check" style="color:#22c55e"></i></div>
+        <h2 class="confirmed-title">Pickup Booked!</h2>
+        <p class="confirmed-sub">Your free doorstep pickup has been scheduled. Our agent will arrive at your location at the selected time.</p>
+        <div class="confirmed-card" id="confirmed-summary"></div>
+        <button class="btn-primary full-btn" onclick="goTo('screen-home')">Back to Home</button>
+      </div>
+    </div>
+  </div>
+
+</div><!-- end app -->
+
+<!-- ========== BOTTOM NAV ========== -->
+<nav class="bottom-nav" id="bottom-nav">
+  <button class="nav-btn active" id="nav-home" onclick="goTo('screen-home')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+    <span>Home</span>
+  </button>
+  <button class="nav-btn" id="nav-sell" onclick="goTo('screen-sell-type')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+    <span>Sell</span>
+  </button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
